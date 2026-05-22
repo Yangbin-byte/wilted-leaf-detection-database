@@ -1,0 +1,5 @@
+path: D:\Robflow_Project\wilted-leaf-detection.yolov7pytorch（3）  # 根目录
+train: train/images/train    # 相对于 path
+val: train/images/val        # 相对于 path
+nc: 2                        # 根据你的实际类别数修改
+names: ['healthy', 'wilted'] # 根据你的实际类别名称修改
